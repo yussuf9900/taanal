@@ -1,0 +1,51 @@
+{
+  "id": "/app",
+  "name": "Taanal — Choisis. Soutiens. Fais émerger.",
+  "short_name": "Taanal",
+  "description": "Révéler les talents par le choix des publics. Application mobile PWA de découverte Zap, soutien communautaire et comparateur créateurs.",
+  "lang": "fr",
+  "start_url": "/app?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3F4F6",
+  "theme_color": "#0F172A",
+  "categories": ["entertainment", "social", "music"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Taanal Zap",
+      "short_name": "Zap",
+      "description": "Découvrir les créateurs en vidéos courtes",
+      "url": "/app?tab=zap",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Classement",
+      "short_name": "Classement",
+      "description": "Consulter le classement transparent par niche",
+      "url": "/app?tab=ranking",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Taanal Business",
+      "short_name": "Business",
+      "description": "Ouvrir l'espace marques et le comparateur Versus",
+      "url": "/b2b",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
